@@ -8,7 +8,7 @@ version = "0.1.1"
 description = "Automated IPOE map asset builder — downloads DEM, imagery, basemap tiles, hydrology, and terrain analysis into a portable GeoPackage."
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "httpx>=0.27",
     "click>=8.1",
@@ -21,7 +21,7 @@ dependencies = [
     "pyproj>=3.6",
     "mgrs>=1.2",
     "military-symbol>=1.0",
-    "Pillow>=10.0",
+    "Pillow>=13.0.0",
     "scipy>=1.11",
 ]
 
